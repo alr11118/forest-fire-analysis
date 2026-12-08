@@ -92,7 +92,7 @@ forest-fire-analysis/
 Install PyPI CLI App:
 
 ```bash
-pip install forest-fire-analysis
+pip install forest-fire-analysis==1.0.1
 ```
 
 Run the analysis:
