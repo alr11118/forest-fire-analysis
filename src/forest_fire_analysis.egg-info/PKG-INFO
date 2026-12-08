@@ -1,14 +1,16 @@
 Metadata-Version: 2.4
 Name: forest-fire-analysis
-Version: 1.0.0
+Version: 1.0.1
 Summary: Explore forest fire data and evaluate burned-area prediction models.
 Requires-Python: >=3.10
 Description-Content-Type: text/markdown
+License-File: LICENSE
 Requires-Dist: pandas
 Requires-Dist: numpy
 Requires-Dist: matplotlib
 Requires-Dist: seaborn
 Requires-Dist: scikit-learn
+Dynamic: license-file
 
 # Forest Fire Analysis: Can Weather Conditions Predict Burned Area?
 
@@ -101,34 +103,16 @@ forest-fire-analysis/
 
 ## Running the Project
 
-Install dependencies:
+Install PyPI CLI App:
 
 ```bash
-pip install -r requirements.txt
+pip install forest-fire-analysis
 ```
 
-Run exploratory analysis:
+Run the analysis:
 
 ```bash
-python3 -m src.exploration
-```
-
-Run target analysis:
-
-```bash
-python3 -m src.target_analysis
-```
-
-Run model experiments:
-
-```bash
-python3 -m src.train
-```
-
-Generate final reports and visualizations:
-
-```bash
-python3 -m src.final_report
+forest-fire-analysis
 ```
 
 ## Tools and Technologies

@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "forest-fire-analysis"
-version = "1.0.0"
+version = "1.0.1"
 description = "Explore forest fire data and evaluate burned-area prediction models."
 readme = "README.md"
 requires-python = ">=3.10"
