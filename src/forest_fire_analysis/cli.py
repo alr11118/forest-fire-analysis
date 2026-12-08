@@ -2,7 +2,7 @@ from forest_fire_analysis.data_loader import load_data, validate_data
 from forest_fire_analysis.exploration import run_exploration
 from forest_fire_analysis.target_analysis import run_analysis
 from forest_fire_analysis.train import run_experiments
-#from forest_fire_analysis.final_report import main as generate_final_report
+from forest_fire_analysis.final_report import main as generate_final_report
 
 
 def main():
@@ -25,7 +25,7 @@ def main():
     run_experiments()
 
     print("\n[5/5] Generating final reports and visualizations...")
-    #generate_final_report()
+    generate_final_report()
 
     print("\n" + "=" * 55)
     print("             PROJECT COMPLETED!")
