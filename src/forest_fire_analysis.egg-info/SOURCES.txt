@@ -13,3 +13,4 @@ src/forest_fire_analysis.egg-info/dependency_links.txt
 src/forest_fire_analysis.egg-info/entry_points.txt
 src/forest_fire_analysis.egg-info/requires.txt
 src/forest_fire_analysis.egg-info/top_level.txt
+src/forest_fire_analysis/data/forestfires.csv
