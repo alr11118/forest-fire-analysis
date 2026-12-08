@@ -1,6 +1,6 @@
 # Forest Fire Analysis: Can Weather Conditions Predict Burned Area?
 
-An exploratory data analysis and machine learning project investigating the relationship between environmental conditions and forest fire damage using the UCI Forest Fires dataset.
+An exploratory data analysis and machine learning project investigating the relationship between environmental conditions and forest fire damage using the Forest Fires dataset.
 
 ## Dataset
 
