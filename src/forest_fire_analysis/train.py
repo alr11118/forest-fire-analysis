@@ -10,7 +10,8 @@ from sklearn.model_selection import KFold, cross_val_predict
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder
 
-from src.data_loader import load_data
+from forest_fire_analysis.data_loader import load_data
+#from forest_fire_analysis.data_loader import load_data
 
 
 RANDOM_STATE = 42

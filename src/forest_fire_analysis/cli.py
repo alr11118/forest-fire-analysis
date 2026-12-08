@@ -1,8 +1,8 @@
-from src.forest_fire_analysis.data_loader import load_data, validate_data
-from src.exploration import run_exploration
-from src.forest_fire_analysis.target_analysis import run_analysis
-from src.forest_fire_analysis.train import run_experiments
-#from src.final_report import main as generate_final_report
+from forest_fire_analysis.data_loader import load_data, validate_data
+from forest_fire_analysis.exploration import run_exploration
+from forest_fire_analysis.target_analysis import run_analysis
+from forest_fire_analysis.train import run_experiments
+#from forest_fire_analysis.final_report import main as generate_final_report
 
 
 def main():

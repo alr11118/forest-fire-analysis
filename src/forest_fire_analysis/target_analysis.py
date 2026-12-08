@@ -5,7 +5,7 @@ import seaborn as sns
 
 from pathlib import Path
 
-from src.data_loader import load_data
+from forest_fire_analysis.data_loader import load_data
 
 sns.set_theme(style="whitegrid")
 

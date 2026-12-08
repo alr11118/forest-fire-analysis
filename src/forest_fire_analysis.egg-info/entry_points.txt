@@ -1,0 +1,2 @@
+[console_scripts]
+forest-fire-analysis = forest_fire_analysis.cli:main

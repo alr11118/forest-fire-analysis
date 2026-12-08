@@ -4,7 +4,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
 
-from src.data_loader import load_data
+from forest_fire_analysis.data_loader import load_data
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 PLOT_DIR = ROOT_DIR / "outputs" / "plots"

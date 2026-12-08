@@ -1,8 +1,7 @@
 import pandas as pd
 from pathlib import Path
 
-ROOT_DIR = Path(__file__).resolve().parent.parent
-DATA_PATH = ROOT_DIR/ "data" / "forestfires.csv"
+DATA_PATH = Path(__file__).resolve().parent / "data" / "forestfires.csv"
 
 def load_data(path: Path = DATA_PATH) -> pd.DataFrame:
     # Load the forest fire data from the CSV file
