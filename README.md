@@ -89,34 +89,16 @@ forest-fire-analysis/
 
 ## Running the Project
 
-Install dependencies:
+Install PyPI CLI App:
 
 ```bash
-pip install -r requirements.txt
+pip install forest-fire-analysis
 ```
 
-Run exploratory analysis:
+Run the analysis:
 
 ```bash
-python3 -m src.exploration
-```
-
-Run target analysis:
-
-```bash
-python3 -m src.target_analysis
-```
-
-Run model experiments:
-
-```bash
-python3 -m src.train
-```
-
-Generate final reports and visualizations:
-
-```bash
-python3 -m src.final_report
+forest-fire-analysis
 ```
 
 ## Tools and Technologies
